@@ -42,7 +42,6 @@ const char *e1inp_ipa_get_bind_addr(void);
 
 /* ipaccess.c requires these functions defined here */
 struct msgb;
-struct msgb *ipa_msg_alloc(int headroom);
 
 int e1inp_int_snd_event(struct e1inp_ts *ts, struct e1inp_sign_link *link, int evt);
 
